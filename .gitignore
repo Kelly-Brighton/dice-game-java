@@ -1,0 +1,13 @@
+# NetBeans generated folders
+/build/
+/dist/
+
+# Compiled Java files
+*.class
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
